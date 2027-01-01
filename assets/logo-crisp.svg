@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="SwerbzShotz camera">
+<defs>
+ <linearGradient id="body" gradientUnits="userSpaceOnUse" x1="0" y1="38" x2="0" y2="139"><stop stop-color="#f38ca8"/><stop offset=".42" stop-color="#c57091"/><stop offset="1" stop-color="#112b55"/></linearGradient>
+ <linearGradient id="lens" gradientUnits="userSpaceOnUse" x1="0" y1="71" x2="0" y2="127"><stop stop-color="#a16686"/><stop offset="1" stop-color="#27385f"/></linearGradient>
+ <linearGradient id="center" gradientUnits="userSpaceOnUse" x1="82" y1="81" x2="102" y2="117"><stop stop-color="#a47c98"/><stop offset="1" stop-color="#4a476e"/></linearGradient>
+</defs>
+<!-- Original flat geometry, traced from the existing brand artwork. -->
+<path fill="url(#body)" d="M40 54V49a6 6 0 0 1 6-6h6a6 6 0 0 1 6 6v5h10V46a8 8 0 0 1 8-8h27a8 8 0 0 1 8 8v8h29a15 15 0 0 1 15 15v55a15 15 0 0 1-15 15H40a15 15 0 0 1-15-15V69a15 15 0 0 1 15-15Z"/>
+<rect x="25" y="81.5" width="130" height="5.5" rx="2.75" fill="#fff"/>
+<rect x="125.5" y="65" width="18" height="16" rx="3" fill="#fff"/>
+<circle cx="90" cy="99" r="36" fill="#fff"/>
+<circle cx="90" cy="99" r="28" fill="url(#lens)"/>
+<circle cx="90" cy="99" r="18" fill="url(#center)"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="SwerbzShotz camera">
+<defs>
+ <linearGradient id="face" x1="0" y1="0" x2=".12" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffb6cf"/><stop offset=".2" stop-color="#ed88aa"/><stop offset=".44" stop-color="#c7759a"/><stop offset=".61" stop-color="#85809e"/><stop offset="1" stop-color="#193652"/></linearGradient>
+ <linearGradient id="side" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d88aaf"/><stop offset=".40" stop-color="#835376"/><stop offset=".67" stop-color="#354b70"/><stop offset="1" stop-color="#101f42"/></linearGradient>
+ <linearGradient id="rim" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff4fb"/><stop offset=".32" stop-color="#f4c4d8"/><stop offset=".62" stop-color="#f8f5ff"/><stop offset="1" stop-color="#6b95c4"/></linearGradient>
+ <linearGradient id="lensside" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#ab91ae"/><stop offset=".7" stop-color="#263e65"/><stop offset="1" stop-color="#142242"/></linearGradient>
+ <radialGradient id="lens" cx=".35" cy=".27" r=".76"><stop stop-color="#aa81a4"/><stop offset=".36" stop-color="#675477"/><stop offset=".75" stop-color="#354767"/><stop offset="1" stop-color="#142c4a"/></radialGradient>
+ <radialGradient id="glass" cx=".33" cy=".14" r=".96"><stop stop-color="#c5a8d2"/><stop offset=".29" stop-color="#94789e"/><stop offset=".75" stop-color="#536584"/><stop offset="1" stop-color="#2b385f"/></radialGradient>
+ <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".65"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <path id="body" d="M41 54H68V46Q68 38 76 38H102Q110 38 110 46V54H139Q155 54 155 70V122Q155 139 138 139H42Q25 139 25 122V70Q25 54 41 54Z"/>
+ <clipPath id="bodyclip"><use href="#body"/></clipPath>
+ <filter id="shadow" x="-35%" y="-35%" width="180%" height="185%"><feDropShadow dx="2" dy="5" stdDeviation="3.5" flood-color="#071322" flood-opacity=".65"/></filter>
+</defs>
+<g filter="url(#shadow)">
+ <!-- Layered physical camera body, not a surrounding tile. -->
+ <g transform="translate(3 8)"><use href="#body" fill="url(#side)" stroke="#263556" stroke-width="1.4"/><path d="M39 139H137Q155 139 155 122V70" fill="none" stroke="#7692b6" stroke-opacity=".6" stroke-width="2"/></g>
+ <use href="#body" transform="translate(2 4)" fill="url(#side)"/>
+ <path d="M39 53V49Q39 44 45 44H53Q59 44 59 49V54Z" transform="translate(2 3)" fill="#9b567c"/>
+ <path d="M39 52V48Q39 43 45 43H52Q58 43 58 48V53Z" fill="url(#face)" stroke="#f4b4cf" stroke-width="1"/>
+ <use href="#body" fill="url(#face)" stroke="#f7bbd6" stroke-opacity=".8" stroke-width="1.35"/>
+ <g clip-path="url(#bodyclip)">
+  <path d="M25 55H156V81Q89 59 25 91Z" fill="url(#shine)" opacity=".35"/>
+  <path d="M25 81H155V87H25Z" fill="#fff9fa"/>
+  <path d="M26 87H154" stroke="#b880a1" stroke-width=".8"/>
+  <path d="M29 121Q29 134 42 135H137Q149 135 151 124" stroke="#34557c" stroke-width="2" stroke-opacity=".65" fill="none"/>
+  <path d="M30 69Q30 58 42 57H67M72 46Q72 42 77 42H102" stroke="#ffedf5" stroke-width="2" stroke-linecap="round" opacity=".65" fill="none"/>
+ </g>
+ <!-- Recessed flash. -->
+ <rect x="124" y="64" width="21" height="19" rx="5" fill="#985d86"/>
+ <rect x="126" y="65" width="17" height="15" rx="3.5" fill="#fff7fc"/>
+ <path d="M128 78V69Q128 67 130 67H138" fill="none" stroke="#fff" stroke-width="1.2"/>
+ <!-- Thick raised lens barrel; white ring retains the original brand. -->
+ <circle cx="92" cy="102" r="36.8" fill="url(#lensside)" stroke="#253756" stroke-width=".6"/>
+ <circle cx="90" cy="97.8" r="36.5" fill="url(#rim)" stroke="#fff5fb" stroke-width=".8"/>
+ <circle cx="90" cy="97.8" r="29.5" fill="#544b6e" stroke="#9e95b5" stroke-width="1"/>
+ <circle cx="90" cy="97.8" r="27.5" fill="url(#lens)" stroke="#2b3257" stroke-width="1"/>
+ <circle cx="90" cy="97.8" r="18.5" fill="url(#glass)" stroke="#a99ab7" stroke-opacity=".55" stroke-width=".8"/>
+ <path d="M75 91Q81 80 92 81" fill="none" stroke="#ead9f6" stroke-opacity=".65" stroke-width="2" stroke-linecap="round"/>
+ <ellipse cx="101" cy="109" rx="4.5" ry="2" fill="#b3d4e9" opacity=".36" transform="rotate(-40 101 109)"/>
+ <path d="M61 84Q71 65 90 64Q106 65 117 78" stroke="#fff" stroke-width="1.8" stroke-linecap="round" opacity=".9" fill="none"/>
+</g>
+</svg>
